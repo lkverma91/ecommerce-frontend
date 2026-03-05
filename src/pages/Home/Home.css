@@ -1,0 +1,93 @@
+.home-page { padding-bottom: 40px; }
+
+.home-section { margin-bottom: 36px; }
+
+.section-header { margin-bottom: 16px; }
+
+.see-all {
+  color: var(--color-primary);
+  font-size: 14px;
+  font-weight: 500;
+  padding: 4px 8px;
+  border-radius: var(--radius-sm);
+  transition: var(--transition);
+}
+.see-all:hover { background: var(--color-background); text-decoration: underline; }
+
+/* Promo strip */
+.promo-strip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin: 32px 0;
+  padding: 20px 24px;
+  background: var(--color-surface);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+}
+
+.promo-strip__item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.promo-strip__icon { font-size: 28px; flex-shrink: 0; }
+.promo-strip__item strong {
+  display: block;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--color-text);
+}
+.promo-strip__item p {
+  font-size: 12px;
+  color: var(--color-textMuted);
+  margin: 2px 0 0;
+}
+
+/* Email signup */
+.email-signup-banner {
+  background: linear-gradient(135deg, var(--color-secondary) 0%, var(--color-secondaryDark) 100%);
+  border-radius: var(--radius-lg);
+  padding: 32px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  margin-top: 32px;
+}
+
+.email-signup-banner__text h3 {
+  color: white;
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+.email-signup-banner__text p { color: rgba(255,255,255,0.7); font-size: 14px; }
+
+.email-signup-form {
+  display: flex;
+  gap: 8px;
+  flex-shrink: 0;
+}
+.email-input {
+  padding: 10px 16px;
+  border-radius: var(--radius-sm);
+  border: none;
+  font-size: 14px;
+  width: 260px;
+  outline: none;
+  color: #111;
+}
+.email-input:focus { box-shadow: 0 0 0 3px rgba(255,153,0,0.4); }
+
+@media (max-width: 900px) {
+  .promo-strip { grid-template-columns: repeat(2, 1fr); }
+  .email-signup-banner { flex-direction: column; align-items: flex-start; padding: 24px; }
+  .email-signup-form { width: 100%; }
+  .email-input { flex: 1; width: auto; }
+}
+@media (max-width: 480px) {
+  .promo-strip { grid-template-columns: 1fr 1fr; gap: 12px; padding: 16px; }
+  .email-signup-form { flex-direction: column; }
+  .email-input { width: 100%; }
+}

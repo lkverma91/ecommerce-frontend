@@ -1,0 +1,132 @@
+.order-confirmation { padding-bottom: 60px; }
+
+.confirmation-card {
+  max-width: 640px;
+  margin: 0 auto;
+  background: var(--color-surface);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+  padding: 48px 40px;
+  text-align: center;
+  box-shadow: var(--shadow-md);
+}
+
+.confirmation-icon { font-size: 72px; margin-bottom: 16px; }
+
+.confirmation-title {
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--color-text);
+  margin-bottom: 8px;
+}
+
+.confirmation-sub {
+  font-size: 16px;
+  color: var(--color-textMuted);
+  margin-bottom: 28px;
+}
+
+.order-details {
+  background: var(--color-background);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  padding: 20px;
+  margin-bottom: 28px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.order-detail-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--color-border);
+}
+.order-detail-row:last-child { border-bottom: none; padding-bottom: 0; }
+
+.order-detail-label { color: var(--color-textMuted); }
+.order-detail-value { font-weight: 600; color: var(--color-text); }
+.order-id { font-family: 'Courier New', monospace; color: var(--color-primary); letter-spacing: 1px; }
+.status-paid { color: var(--color-success); }
+.status-processing { color: var(--color-primaryDark); }
+
+/* Timeline */
+.tracking-timeline {
+  text-align: left;
+  margin-bottom: 32px;
+  padding: 20px;
+  background: var(--color-background);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+}
+.tracking-timeline h3 {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: 16px;
+}
+
+.timeline { display: flex; flex-direction: column; gap: 0; }
+
+.timeline-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding-bottom: 16px;
+  position: relative;
+}
+.timeline-item:last-child { padding-bottom: 0; }
+.timeline-item:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  left: 11px;
+  top: 24px;
+  width: 2px;
+  height: calc(100% - 8px);
+  background: var(--color-border);
+}
+.timeline-item.done::after { background: var(--color-success); }
+
+.timeline-dot {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 2px solid var(--color-border);
+  background: var(--color-surface);
+  flex-shrink: 0;
+  position: relative;
+  z-index: 1;
+  transition: var(--transition);
+}
+.timeline-item.done .timeline-dot {
+  background: var(--color-success);
+  border-color: var(--color-success);
+}
+
+.timeline-content { display: flex; flex-direction: column; gap: 2px; }
+.timeline-content strong { font-size: 14px; font-weight: 600; color: var(--color-text); }
+.timeline-content span { font-size: 12px; color: var(--color-textMuted); }
+.timeline-item.done .timeline-content strong { color: var(--color-success); }
+
+.confirmation-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.confirmation-note {
+  font-size: 13px;
+  color: var(--color-textMuted);
+  line-height: 1.6;
+}
+
+@media (max-width: 600px) {
+  .confirmation-card { padding: 24px 16px; }
+  .confirmation-title { font-size: 22px; }
+}

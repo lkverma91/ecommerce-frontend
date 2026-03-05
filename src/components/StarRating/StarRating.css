@@ -1,0 +1,48 @@
+.star-rating {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.stars {
+  display: flex;
+  gap: 1px;
+}
+
+.star-wrapper {
+  position: relative;
+  display: inline-block;
+  line-height: 1;
+}
+
+.star {
+  display: block;
+  line-height: 1;
+}
+
+.star-empty {
+  color: #ddd;
+}
+
+.star-filled {
+  position: absolute;
+  top: 0;
+  left: 0;
+  overflow: hidden;
+  color: #FF9900;
+  white-space: nowrap;
+}
+
+.star-rating--sm .star { font-size: 14px; }
+.star-rating--md .star { font-size: 18px; }
+.star-rating--lg .star { font-size: 24px; }
+
+.review-count {
+  color: var(--color-primary);
+  font-size: 12px;
+  cursor: pointer;
+}
+.review-count:hover { text-decoration: underline; }
+
+.star-rating--md .review-count { font-size: 14px; }
+.star-rating--lg .review-count { font-size: 16px; }
